@@ -1,7 +1,7 @@
 
 # Hi, I'm Widler Noel 👋
 
-**Computer Science Graduate | Software Developer | Entrepreneur**
+**Computer Science Graduate | Software Developer**
 
 I build software solutions that solve real-world problems, with interests in full-stack development, artificial intelligence, automation, and software reliability.
 
